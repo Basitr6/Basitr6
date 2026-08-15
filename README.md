@@ -151,7 +151,7 @@ I'm open to collaborating on **networking, Python, automation, IT infrastructure
   <a href="https://github.com/Basitr6">
     <img src="https://img.shields.io/badge/GitHub-Basitr6-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="www.linkedin.com/in/basit-rehman">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
