@@ -1,173 +1,34 @@
-# 👋 Hi, I'm Basit Rehman
+# Basit Rehman
 
-🌐 Based in Islamabad, Pakistan | 🎓 Computer Engineering Student at COMSATS University
+**Network engineering · Python automation**  
+[Portfolio](https://basitrehman.tech/) · [LinkedIn](https://www.linkedin.com/in/basit-rehman/) · [Email](mailto:basitrehman159@gmail.com)
 
-### 💻 Networking | Python | IT Support | Cloud | Automation | Technical Documentation
+I’m a final-year Computer Engineering student at COMSATS University Islamabad, Attock Campus. I design and test Cisco networks and build Python tools to monitor devices and automate everyday tasks.
 
-Welcome to my GitHub profile! I'm a Computer Engineering student interested in **computer networks, Python development, IT infrastructure, automation, and cloud technologies**.
+During my **PTCL Group internship** in Islamabad, I worked with the Data Centre Network Operations team. In Cisco labs, I configured VLANs, tested inter-VLAN routing, and traced connectivity problems to mismatched trunk settings.
 
-I enjoy building practical projects, designing network infrastructures, automating repetitive tasks, and learning how software and infrastructure work together.
+I’m open to **entry-level network engineering, NOC, and infrastructure support roles** in Islamabad, Rawalpindi, or remotely.
 
-Currently exploring **network automation, enterprise networking, Python development, Linux, and cloud technologies**.
+## Network engineering
 
----
+### [Campus Network Architecture](https://github.com/Basitr6/Campus-Network-Architecture/tree/main/Campus%20Network%20Architecture)
 
-## 🛠️ Technologies & Tools
+I redesigned a flat campus network as a three-tier Cisco Packet Tracer simulation connecting academic buildings, administration, and hostels. I used VLSM to size subnets and VLANs to separate voice, data, and IoT traffic.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,git,github,vscode,aws,figma" />
-</p>
+[View topology](https://github.com/Basitr6/Campus-Network-Architecture/blob/main/Campus%20Network%20Architecture/image.png) · [Inspect device configurations](https://github.com/Basitr6/Campus-Network-Architecture/tree/main/Campus%20Network%20Architecture/Device%20Configurations)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=matlab" />
-</p>
+### [NetSentinel](https://github.com/Basitr6/NetSentinel)
 
-### 🔧 Networking & Infrastructure
+I built a Python and Scapy desktop monitor that flags unfamiliar devices and suspicious IP-to-MAC mappings on a local network. The monitoring logic runs separately from the interface, so I can change detection rules without rewriting the display.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux" />
-</p>
+## Software and systems
 
-**Networking:**
-`TCP/IP` `OSI Model` `VLANs` `STP` `OSPF` `ACLs` `EtherChannel` `Trunking` `Inter-VLAN Routing` `Cisco Switching` `Network Troubleshooting`
+| Project | What it does |
+| --- | --- |
+| [Smart File Organizer](https://github.com/Basitr6/smart-file-organizer) | Previews file moves, sorts files by extension, and lets users undo changes in a Python desktop app. |
+| [RISC-V Processor Simulator](https://github.com/Basitr6/RISC--V-Simulator-) | Connects a Verilog processor core to a Python dashboard so users can follow instruction execution. |
+| [Wine Cultivar Classification](https://github.com/Basitr6/wine-classification-naive-bayes) | Compares a perfect 35-sample test result with 97.09% mean accuracy across five validation folds using Gaussian Naive Bayes. |
 
-**Tools:**
-`Cisco Packet Tracer` `Linux CLI` `Git` `GitHub` `VS Code` `MATLAB` `LabVIEW` `Figma`
+## Current work
 
-**Programming:**
-`Python` `C` `C++` `REST APIs`
-
-**Other:**
-`Technical Documentation` `IT Support` `Network Design` `System Administration` `Data Organization` `Automation`
-
----
-
-## 🚀 Featured Projects
-
-### 📁 Smart File Organizer
-
-A Python-based automation project designed to organize files automatically into categorized folders based on their file types.
-
-**Tech:** `Python` `Automation` `File Handling`
-
----
-
-### 🌐 Enterprise Network Design
-
-A Cisco Packet Tracer enterprise network designed using a structured **Core–Distribution–Access architecture**, with multiple departments, VLAN segmentation, trunking, routing, management networks, and server infrastructure.
-
-**Tech:** `Cisco` `Networking` `VLAN` `STP` `OSPF` `EtherChannel` `Packet Tracer`
-
----
-
-### 🎨 UI/UX Design Projects
-
-User interface and experience design work created using **Figma**, focusing on clean layouts, usability, and practical digital experiences.
-
-**Tech:** `Figma` `UI/UX Design`
-
----
-
-## 💼 Experience
-
-### Technology Intern — PTCL Group
-
-📍 Islamabad, Pakistan
-
-Worked with the **Data Centre Network and Cloud/EDN environment**, gaining practical exposure to enterprise networking and infrastructure operations.
-
-Key areas included:
-
-* Cisco switching and network configuration
-* Enterprise networking concepts
-* Data centre network operations
-* Cloud infrastructure concepts
-* Network troubleshooting
-* Cisco Packet Tracer and CCNA-related practice
-* Technical documentation
-
----
-
-## 🎓 Education
-
-### COMSATS University Islamabad
-
-**Bachelor of Science in Computer Engineering**
-
-📍 Attock Campus
-
-Currently developing skills across:
-
-`Computer Networks` `Programming` `Embedded Systems` `Control Systems` `Computer Architecture` `Cloud Computing` `IT Infrastructure`
-
----
-
-## 📚 Certifications & Learning
-
-* 🎓 Google Project Management
-* 🤖 Google AI Essentials
-* 🌐 Cisco Networking Academy — Introduction to Networks
-* 💼 Business Communication & AI for Professionals — LUMS
-* 🏆 COMBITS 2025
-* 🌐 CCNA 200-301 Network Fundamentals — Currently Learning
-* ☁️ Cloud Computing — Currently Learning
-
----
-
-## 🔭 Currently Learning
-
-```text
-🌐 Enterprise Networking
-🐍 Python Automation
-🔧 Network Automation
-🐧 Linux & System Administration
-☁️ Cloud Computing
-🔌 REST APIs
-🛡️ Network Security
-📊 Technical Documentation
-```
-
----
-
-## 🎯 Areas of Interest
-
-* 🌐 Computer Networking
-* 🖥️ IT Infrastructure
-* 🐍 Python Development
-* ⚙️ Automation
-* ☁️ Cloud Infrastructure
-* 🔐 Network Security
-* 🛠️ IT Support
-* 📋 Technical Documentation
-
----
-
-## 🤝 Let's Connect!
-
-I'm open to collaborating on **networking, Python, automation, IT infrastructure, and technical projects**.
-
-<p align="center">
-  <a href="https://github.com/Basitr6">
-    <img src="https://img.shields.io/badge/GitHub-Basitr6-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  
-  <a href="https://www.linkedin.com/in/basit-rehman/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  
-  <a href="mailto:basitrehman159@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-## ⚡ Fun Fact
-
-I enjoy turning **repetitive technical tasks into automated workflows** and building projects that solve practical problems.
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Basitr6&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+For my final-year project, my team and I are testing adaptive traffic signals in SUMO. We forecast congestion ten minutes ahead, refresh predictions every five minutes, and send signal changes over MQTT to simulated ESP32 intersections in Wokwi.
