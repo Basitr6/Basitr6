@@ -1,5 +1,4 @@
-<h1 align="center">👋 Hi, I'm Basit Rehman</h1>
-<p align="center"><strong>Network Engineering &nbsp; • &nbsp; Python Automation &nbsp; • &nbsp; Cloud Infrastructure</strong></p>
+![Basit Rehman · Python Automation and Network Engineering](./assets/profile.svg)
 
 <p align="center">
   <a href="https://basitrehman.tech/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
@@ -48,6 +47,6 @@ I built a Python and Scapy desktop monitor that flags unfamiliar devices and sus
 | ⚙️ [RISC-V Processor Simulator](https://github.com/Basitr6/RISC--V-Simulator-) | Connects a Verilog processor core to a Python dashboard so users can follow instruction execution. |
 | 📊 [Wine Cultivar Classification](https://github.com/Basitr6/wine-classification-naive-bayes) | Compares a perfect 35-sample test result with 97.09% mean accuracy across five validation folds using Gaussian Naive Bayes. |
 
-## 🚦 Current work · Adaptive traffic signals
+## 🧑‍💻 Current work · Adaptive traffic signals
 
 For my final-year project, my team and I are testing adaptive traffic signals in SUMO. We forecast congestion ten minutes ahead, refresh predictions every five minutes, and send signal changes over MQTT to simulated ESP32 intersections in Wokwi.
