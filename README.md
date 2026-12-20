@@ -28,17 +28,18 @@ Can a junction respond to a queue before it forms? My team and I use **STGCN** t
 
 ## Experience & toolkit
 
-**PTCL Group · Technology Intern**  
-Data Centre Network Operations · Islamabad, Pakistan
+![PTCL Group · Technology Intern · Data Centre Network Operations · Islamabad · June–July 2026](./assets/internship.svg)
 
-In one Cisco lab, I traced a trunk issue to a native VLAN mismatch. I compared both ends of the link, corrected the configuration and checked the trunk status again.
+**Cisco lab highlight** · I traced a trunk issue to a native VLAN mismatch by comparing both ends of the link. After correcting the configuration, I checked the trunk status again.
+
+<p align="center">
+<img width="49%" src="./assets/netkit.svg" alt="Networking — Cisco IOS, VLANs, OSPF, STP, EtherChannel and ACLs">
+<img width="49%" src="./assets/pykit.svg" alt="Python tools — Scapy, Tkinter, pandas and scikit-learn">
+</p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,c,cpp,matlab,linux,aws,git,github,vscode,figma&amp;perline=5" alt="Python, C, C++, MATLAB, Linux, AWS, Git, GitHub, VS Code and Figma">
 </p>
-
-**Networking** &nbsp; Cisco IOS · VLANs · OSPF · STP · EtherChannel · ACLs  
-**Python** &nbsp; Scapy · Tkinter · pandas · scikit-learn
 
 ---
 
